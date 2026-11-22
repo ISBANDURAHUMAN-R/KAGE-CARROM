@@ -10,10 +10,10 @@
 Kage Carrom is a 2D physics-based web simulation of the traditional tabletop Carrom board game. It features accurate zero-gravity rigid-body dynamics, powder friction modeling, and official international rules enforcement including Queen cover mechanics and penalty scratches. The project also provides three distinct AI opponents utilizing geometric raycasting and cushion bank shot calculations.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Pointer / Touch Input"] --> B["Aim & Impulse Resolver"]
     B --> C["Matter.js 2D Physics"]
-    C --> D["Velocity Damping & Pocket Capture"]
+    C --> D["Velocity Damping &<br/>Pocket Capture"]
     D --> E["Referee Rules Engine"]
     E --> F["Canvas 2D Renderer"]
     E --> G["Procedural Web Audio"]
