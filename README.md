@@ -11,12 +11,12 @@ Kage Carrom is a 2D physics-based web simulation of the traditional tabletop Car
 
 ```mermaid
 flowchart TD
-    A["Pointer / Touch Input"] --> B["Aim & Impulse Resolver"]
-    B --> C["Matter.js 2D Physics"]
-    C --> D["Velocity Damping &<br/>Pocket Capture"]
-    D --> E["Referee Rules Engine"]
-    E --> F["Canvas 2D Renderer"]
-    E --> G["Procedural Web Audio"]
+    A["&nbsp; Pointer / &nbsp;<br/>&nbsp; Touch Input &nbsp;"] --> B["&nbsp; Aim &amp; Impulse &nbsp;<br/>&nbsp; Resolver &nbsp;"]
+    B --> C["&nbsp; Matter.js &nbsp;<br/>&nbsp; 2D Physics &nbsp;"]
+    C --> D["&nbsp; Velocity Damping &nbsp;<br/>&nbsp; &amp; Pocket Capture &nbsp;"]
+    D --> E["&nbsp; Referee Rules &nbsp;<br/>&nbsp; Engine &nbsp;"]
+    E --> F["&nbsp; Canvas 2D &nbsp;<br/>&nbsp; Renderer &nbsp;"]
+    E --> G["&nbsp; Procedural &nbsp;<br/>&nbsp; Web Audio &nbsp;"]
 ```
 
 ## ❖ Key Features
