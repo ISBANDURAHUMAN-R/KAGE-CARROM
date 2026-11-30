@@ -1,67 +1,140 @@
+# ◈ KAGE CARROM — 2D Physics-Based Carrom Game
+
 <p align="center">
   <img src="./screenshots/gameplay.png" alt="Kage Carrom - Live Gameplay Board" width="100%">
 </p>
 
-# ◈ Kage Carrom
+<p align="center">
+  A browser-based Carrom simulation featuring realistic physics, strategic AI opponents, and official game rules.
+</p>
 
-**Live Website:** [https://isbandurahuman-r.github.io/KAGE-CARROM/](https://isbandurahuman-r.github.io/KAGE-CARROM/)
+<p align="center">
+  <a href="https://isbandurahuman-r.github.io/KAGE-CARROM/">Live Website</a>
+</p>
 
-## ◆ About the Project
-Kage Carrom is a 2D physics-based web simulation of the traditional tabletop Carrom board game. It features accurate zero-gravity rigid-body dynamics, powder friction modeling, and official international rules enforcement including Queen cover mechanics and penalty scratches. The project also provides three distinct AI opponents utilizing geometric raycasting and cushion bank shot calculations.
+<p align="center">
+  ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+  ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
+  ![Matter.js](https://img.shields.io/badge/Matter.js-0.20-orange)
+  ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?logo=tailwindcss&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black)
+</p>
+
+---
+
+## ✴︎ About
+
+KAGE CARROM is a 2D physics-based web simulation of the traditional tabletop Carrom game. It combines realistic rigid-body physics, friction modelling, collision dynamics, and official international rules to recreate the tabletop experience in a browser.
+
+The game features three AI difficulty levels with geometric raycasting and cushion bank-shot calculations. Players can compete locally, challenge AI opponents, or practice their shots in a sandbox mode.
+
+## ❖ Key Features
+
+- **Realistic Physics:** Matter.js-powered 2D physics with collision restitution, friction, and pocket capture dynamics.
+- **Official Rules:** Referee system handling turn retention, Queen covering requirements, and penalty deductions.
+- **Three AI Opponents:** Rookie, Tactical, and Shadow Master difficulty levels.
+- **Bank Shot Calculations:** AI targeting supports direct shots and one-cushion bank shots.
+- **Multiple Game Modes:** Local 2-player pass-and-play, single-player versus AI, and practice sandbox.
+- **Procedural Audio:** Web Audio API synthesizer generates game sounds without external audio assets.
+- **Game Persistence:** LocalStorage saves career statistics, match records, and game settings.
+- **Automated Testing:** Unit tests cover referee scoring, turn alternation, and AI targeting heuristics.
+
+## ➴ System Architecture
 
 ```mermaid
 flowchart TD
-    A["&nbsp; Pointer / &nbsp;<br/>&nbsp; Touch Input &nbsp;"] --> B["&nbsp; Aim &amp; Impulse &nbsp;<br/>&nbsp; Resolver &nbsp;"]
-    B --> C["&nbsp; Matter.js &nbsp;<br/>&nbsp; 2D Physics &nbsp;"]
-    C --> D["&nbsp; Velocity Damping &nbsp;<br/>&nbsp; &amp; Pocket Capture &nbsp;"]
-    D --> E["&nbsp; Referee Rules &nbsp;<br/>&nbsp; Engine &nbsp;"]
-    E --> F["&nbsp; Canvas 2D &nbsp;<br/>&nbsp; Renderer &nbsp;"]
-    E --> G["&nbsp; Procedural &nbsp;<br/>&nbsp; Web Audio &nbsp;"]
+    A["Player Input<br/>Pointer / Touch"] --> B["Aim & Impulse Resolver"]
+    B --> C["Matter.js Physics Engine"]
+    C --> D["Velocity Damping & Collision Handling"]
+    D --> E["Pocket Detection"]
+    E --> F["Referee Rules Engine"]
+
+    F --> G["Scoring & Turn Management"]
+    F --> H["Game State Manager"]
+
+    H --> I["Canvas 2D Renderer"]
+    H --> J["LocalStorage Persistence"]
+    H --> K["AI Opponent Engine"]
+
+    K --> L["Geometric Raycasting"]
+    K --> M["Cushion Bank-Shot Calculation"]
+    L --> B
+    M --> B
+
+    H --> N["Web Audio API"]
 ```
 
-## ❖ Key Features
-- 2D top-down physics engine powered by Matter.js with realistic rebound restitution and pocket suction dynamics.
-- Complete official Carrom referee system enforcing turn retention, Queen covering requirements, and penalty deductions.
-- Three AI difficulty tiers (Rookie, Tactical, and Shadow Master) supporting direct and 1-cushion bank shots.
-- Procedural audio synthesizer built with the Web Audio API with zero external audio asset dependencies.
-- Local 2-player pass-and-play, single-player vs AI, and practice sandbox game modes.
-- LocalStorage persistence for career statistics, match records, and game settings.
-- Automated unit test suite with 100% pass rate covering referee scoring, turn alternation, and AI targeting heuristics.
+## ➵ Quick Start
+
+1. Clone the repository and install its dependencies.
+2. Start the Vite development server.
+3. Open the local URL displayed in the terminal.
+4. Choose a game mode and start playing.
 
 ## ⬢ Technologies Used
-- React 19
-- Vite 8
-- Matter.js 0.20
-- HTML5 Canvas 2D
-- Tailwind CSS 3.4
-- Web Audio API
-- Lucide React
-- Canvas Confetti
-- Node.js Test Runner (`node:test`)
 
-## § Requirements
-- Node.js (v18.0.0 or higher)
+| Technology | Purpose |
+|---|---|
+| React 19 | User interface |
+| Vite 8 | Development server and build tool |
+| Matter.js 0.20 | 2D physics simulation |
+| HTML5 Canvas 2D | Game board rendering |
+| Tailwind CSS 3.4 | Styling |
+| Web Audio API | Procedural sound generation |
+| Lucide React | Interface icons |
+| Canvas Confetti | Visual effects |
+| LocalStorage | Local game data persistence |
+| Node.js Test Runner | Automated unit testing |
+
+## ⟡ Requirements
+
+- Node.js v18.0.0 or higher
 - npm or yarn
+- Modern web browser with Canvas and Web Audio API support
 
-## ▲ Installation & Execution
+## ▲ Installation
+
+**1. Clone the repository**
+
 ```bash
-# Install dependencies
+git clone https://github.com/ISBANDURAHUMAN-R/KAGE-CARROM.git
+cd KAGE-CARROM
+```
+
+**2. Install dependencies**
+
+```bash
 npm install
+```
 
-# Start development server
+**3. Start the development server**
+
+```bash
 npm run dev
+```
 
-# Run automated unit test suite
+**4. Run automated tests**
+
+```bash
 npm test
+```
 
-# Run linter
+**5. Run the linter**
+
+```bash
 npm run lint
+```
 
-# Build for production
+**6. Build for production**
+
+```bash
 npm run build
 ```
 
 ## ※ Developer
-Developer: ISBANDU RAHUMAN R  
-GitHub: https://github.com/ISBANDURAHUMAN-R  
-Live Website: https://isbandurahuman-r.github.io/KAGE-CARROM/
+
+**Created, Developed & Owned by Isbandu Rahuman R**
+
+GitHub: [ISBANDURAHUMAN-R](https://github.com/ISBANDURAHUMAN-R)
+
+KAGE CARROM is an independently developed browser-based Carrom game combining physics simulation, strategic AI, and traditional gameplay rules.
