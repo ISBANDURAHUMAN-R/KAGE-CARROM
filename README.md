@@ -9,7 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://isbandurahuman-r.github.io/KAGE-CARROM/">Live Website</a>
+  <a href="https://isbandurahuman-r.github.io/KAGE-CARROM/">
+    <img src="https://img.shields.io/badge/PLAY-LIVE_WEBSITE-DC143C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Play KAGE CARROM">
+  </a>
 </p>
 
 <p align="center">
@@ -19,6 +21,8 @@
   <img src="https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
   <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
 </p>
+
+
 ---
 
 ## ✴︎ About
