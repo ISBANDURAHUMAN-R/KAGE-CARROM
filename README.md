@@ -13,13 +13,12 @@
 </p>
 
 <p align="center">
- <img src = ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black) >
-  ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
-  ![Matter.js](https://img.shields.io/badge/Matter.js-0.20-orange)
-  ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?logo=tailwindcss&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black)
+  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Matter.js-0.20-orange" alt="Matter.js">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
 </p>
-
 ---
 
 ## ✴︎ About
