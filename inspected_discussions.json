@@ -1,0 +1,66 @@
+[
+  {
+    "url": "https://github.com/fastapi/fastapi/discussions/16748",
+    "title": "Should explicit None in ServerSentEvent data serialize as JSON null? \u00b7 fastapi/fastapi \u00b7 Discussion #16748 \u00b7 GitHub",
+    "has_accepted_answer": false,
+    "num_comments": 0,
+    "author_body_snippet": "No body found",
+    "comments_snippets": []
+  },
+  {
+    "url": "https://github.com/fastapi/fastapi/discussions/16742",
+    "title": "functools.partial endpoint description issue: docs show the partial docstring \u00b7 fastapi/fastapi \u00b7 Discussion #16742 \u00b7 GitHub",
+    "has_accepted_answer": false,
+    "num_comments": 0,
+    "author_body_snippet": "No body found",
+    "comments_snippets": []
+  },
+  {
+    "url": "https://github.com/fastapi/fastapi/discussions/16741",
+    "title": "Starlette Route and WebSocketRoute middleware dropped when included via APIRouter \u00b7 fastapi/fastapi \u00b7 Discussion #16741 \u00b7 GitHub",
+    "has_accepted_answer": false,
+    "num_comments": 0,
+    "author_body_snippet": "No body found",
+    "comments_snippets": []
+  },
+  {
+    "url": "https://github.com/orgs/community/discussions/213272",
+    "title": "GitHub Actions workflow stuck in Queued \u2014 cancellation fails \u00b7 community \u00b7 Discussion #213272 \u00b7 GitHub",
+    "has_accepted_answer": false,
+    "num_comments": 0,
+    "author_body_snippet": "No body found",
+    "comments_snippets": []
+  },
+  {
+    "url": "https://github.com/orgs/community/discussions/213265",
+    "title": "Daily scheduled workflows missing or delayed by more than 7 hours; manual and push runs succeed \u00b7 community \u00b7 Discussion #213265 \u00b7 GitHub",
+    "has_accepted_answer": false,
+    "num_comments": 0,
+    "author_body_snippet": "No body found",
+    "comments_snippets": []
+  },
+  {
+    "url": "https://github.com/orgs/community/discussions/213232",
+    "title": "GitHub Actions scheduled workflows are not triggering, while manual dispatch works \u00b7 community \u00b7 Discussion #213232 \u00b7 GitHub",
+    "has_accepted_answer": false,
+    "num_comments": 0,
+    "author_body_snippet": "No body found",
+    "comments_snippets": []
+  },
+  {
+    "url": "https://github.com/ultralytics/ultralytics/discussions/27149",
+    "title": "Overcoming False Positives in Real-Time Computer Vision for Engine Room Oil Leak Detection \u00b7 ultralytics \u00b7 Discussion #27149 \u00b7 GitHub",
+    "has_accepted_answer": false,
+    "num_comments": 0,
+    "author_body_snippet": "No body found",
+    "comments_snippets": []
+  },
+  {
+    "url": "https://github.com/vercel/next.js/discussions/101644",
+    "title": "Is route with unlisted params for nested dynamic route segments upgraded after first visit? \u00b7 vercel/next.js \u00b7 Discussion #101644 \u00b7 GitHub",
+    "has_accepted_answer": false,
+    "num_comments": 0,
+    "author_body_snippet": "No body found",
+    "comments_snippets": []
+  }
+]
