@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+ <img src = ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black) >
   ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
   ![Matter.js](https://img.shields.io/badge/Matter.js-0.20-orange)
   ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?logo=tailwindcss&logoColor=white)
